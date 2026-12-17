@@ -1,0 +1,38 @@
+[project]
+name = "fillbook"
+version = "0.1.0"
+description = "Append-only fill ledger with idempotent ingest, FIFO lots, broker reconciliation and a small risk engine"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.30",
+    "fastapi>=0.115",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "uvicorn>=0.32",
+]
+
+[project.scripts]
+fillbook = "fillbook.cli:main"
+
+[dependency-groups]
+dev = ["asyncpg-stubs>=0.30", "httpx>=0.27", "hypothesis>=6.115", "mypy>=1.13", "pytest>=8.3", "pytest-asyncio>=0.24", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "ASYNC", "DTZ"]
+
+[tool.mypy]
+strict = true
+packages = ["fillbook"]
+mypy_path = "src"
