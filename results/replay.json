@@ -1,0 +1,65 @@
+{
+  "seed": 7,
+  "unique_fills": 20000,
+  "deliveries": 40000,
+  "inserted": 20000,
+  "symbols": 40,
+  "seconds": 18.6,
+  "drift": {
+    "naive_insert_arrival_order": {
+      "symbols_with_wrong_qty": 40,
+      "abs_qty_drift": "81911.000000",
+      "symbols_with_wrong_fifo_cost": 40,
+      "abs_realized_drift": "366198.460000000000"
+    },
+    "deduplicated_arrival_order": {
+      "symbols_with_wrong_qty": 0,
+      "abs_qty_drift": "0.000000",
+      "symbols_with_wrong_fifo_cost": 33,
+      "abs_realized_drift": "1753.750000000000"
+    },
+    "fillbook": {
+      "symbols_with_wrong_qty": 0,
+      "abs_qty_drift": "0.000000",
+      "symbols_with_wrong_fifo_cost": 0,
+      "abs_realized_drift": "0E-12"
+    }
+  },
+  "reconciliation": {
+    "runs_during_session": 78,
+    "runs_with_quantity_break": 78,
+    "quantity_breaks": 902,
+    "cost_unexplained_breaks": 0,
+    "final_breaks": {
+      "cost_method": 38
+    },
+    "final_abs_cost_difference": "45536.170000000000"
+  },
+  "pnl": {
+    "fifo_total_at_mid": "-162911.090000000000",
+    "average_cost_total_at_mid": "-162911.090000",
+    "fifo_realized": "-101239.390000000000",
+    "average_cost_realized": "-91318.89",
+    "intraday_at_mid": "-162911.090000000000"
+  },
+  "risk": {
+    "gross_exposure": "14061314.560000000",
+    "option_delta_shares": "8591.281400000000",
+    "market_value": "645979.650000000",
+    "realized": "-101239.390000000000",
+    "unrealized": "-71675.700000000000",
+    "haircut": "10004.00000000",
+    "haircut_symbols": [
+      "EQAJ270115C00185000",
+      "EQAG270115C00042000",
+      "EQAD270115P00048000",
+      "EQAA270115P00143000"
+    ],
+    "breaches": [
+      "gross_exposure",
+      "option_delta"
+    ]
+  },
+  "machine": "Darwin arm64, Python 3.12.7",
+  "failed_claims": []
+}
