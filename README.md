@@ -8,6 +8,8 @@ equities, 10 options), reports positions on average cost, and delivers fills lat
 more than once. This project has never been connected to Alpaca or any other broker, and contains no
 real market or account data.
 
+![Symbols with a wrong FIFO cost out of 40: plain insert 40, deduplicated in arrival order 33, fillbook 0](docs/results.svg)
+
 ## The problem
 
 A broker's fill feed is at-least-once. If each delivery is simply inserted and summed, two things
